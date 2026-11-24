@@ -1,6 +1,6 @@
 ---
 title: Duras
 url: /duras/
-latitude: 44.676
-longitude: 0.181
+latitude: 44.677
+longitude: 0.182
 ---
